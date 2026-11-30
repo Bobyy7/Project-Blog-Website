@@ -1,6 +1,6 @@
 export const MainHeader = () => {
   return (
-    <div className="flex mt-[32px] px-[48px] justify-between">
+    <div className="flex mt-8 px-12 justify-between">
       <p className=" text-[#444748] font-semibold text-[11px]">
         VOLUME IV — ISSUE 18 — AUTUMN INQUIRIES
       </p>
