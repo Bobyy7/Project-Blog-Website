@@ -1,6 +1,6 @@
 export const Header = () => {
   return (
-    <div className="flex justify-between px-[48px] py-[22px] items-center border-b-3 ">
+    <div className="flex justify-between px-12 py-5.5 items-center border-b-3 ">
       <div className="text-[26px] font-medium text-[#1C1C17]">
         <h1>The Monograph</h1>
       </div>
