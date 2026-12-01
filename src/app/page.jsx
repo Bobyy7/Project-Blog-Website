@@ -19,6 +19,7 @@ export default function Home() {
       <MainCardsHeader />
       <div className="flex w-fit m-auto gap-4 py">
         <MainCard
+          image="./card-1.jpg"
           topic="DESIGN"
           time="5 MIN"
           title="On Deliberate Slowness in
@@ -28,6 +29,7 @@ precision yields objects that age with…"
           by="ELENA ROSTOVA"
         />
         <MainCard
+          image="./card-2.jpg"
           topic="CULTURE"
           time="8 MIN"
           title="The Ephemeral Nature of
@@ -37,15 +39,18 @@ clouds, and our delicate collective…"
           by="MARC CHEN"
         />
         <MainCard
+          image="./card-3.jpg"
           topic="VISUALS"
           time="4 MIN"
           title="Typography as Ambient
+          
 Atmosphere"
           desc="How kerning, ligature weight, and leading
 construct the subconscious acoustic…"
           by="ARIA LINDQVIST"
         />
         <MainCard
+          image="./card-4.jpg"
           topic="TRAVEL"
           time="6 MIN"
           title="Notes from a Hillside Studio
