@@ -11,13 +11,13 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="bg-[#FDF9F1] w-screen h-screen">
+    <div className="bg-[#FDF9F1] w-screen min-h-screen">
       <Header />
       <MainHeader />
       <MainHero />
       <MainTopic />
       <MainCardsHeader />
-      <div className="flex">
+      <div className="flex w-fit m-auto gap-4 py">
         <MainCard
           topic="DESIGN"
           time="5 MIN"
@@ -27,9 +27,33 @@ Modern Craftsmanship"
 precision yields objects that age with…"
           by="ELENA ROSTOVA"
         />
-        <MainCard />
-        <MainCard />
-        <MainCard />
+        <MainCard
+          topic="CULTURE"
+          time="8 MIN"
+          title="The Ephemeral Nature of
+Digital Archives"
+          desc="Examining bit rot, ephemeral storage
+clouds, and our delicate collective…"
+          by="MARC CHEN"
+        />
+        <MainCard
+          topic="VISUALS"
+          time="4 MIN"
+          title="Typography as Ambient
+Atmosphere"
+          desc="How kerning, ligature weight, and leading
+construct the subconscious acoustic…"
+          by="ARIA LINDQVIST"
+        />
+        <MainCard
+          topic="TRAVEL"
+          time="6 MIN"
+          title="Notes from a Hillside Studio
+in Kyoto"
+          desc="Reflections on timber joints, rainfall
+rhythm on copper gutters, and finding…"
+          by="JULIAN VANCE"
+        />
       </div>
       <MainArticle />
       <MainFooter />

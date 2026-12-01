@@ -1,6 +1,6 @@
 export const MainArticle = () => {
   return (
-    <div className="flex flex-col border-b-2">
+    <div className="flex flex-col border-t-2 border-b-2">
       <div className="w-full max-w-3xl mt-20 pb-12">
         <p>THE CURATORIAL INTENT</p>
         <h2>

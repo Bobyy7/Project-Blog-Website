@@ -13,31 +13,29 @@ export const MainCardsHeader = () => {
 
 export const MainCard = (props) => {
   return (
-    <div className="flex flex-col mt-10 border-b-2 pb-16">
+    <div className="flex flex-col max-w-296 m-auto mt-10 pb-16">
       <div>
-        <img className="w-68 h-42.5" src="./card-1.jpg" alt="" />
+        <img className="" src="./card-1.jpg" alt="" />
       </div>
 
       <div className="flex flex-start gap-2 text-[11px] font-semibold text-[#444748]">
+        {props.topic}
         <p>·</p>
-        <p>5 MIN</p>
+        {props.time}
       </div>
 
       <div>
         <h3 className="font-medium text-[22px] text-[#1c1c17]">
-          On Deliberate Slowness in Modern Craftsmanship
+          {props.title}
         </h3>
       </div>
 
       <div>
-        <p className="font-normal text-[14px] text-[#444748]">
-          Why the refusal to accelerate manual precision yields objects that age
-          with…
-        </p>
+        <p className="font-normal text-[14px] text-[#444748]">{props.desc}</p>
       </div>
 
       <div className="text-[11px] font-semibold text-[#444748]">
-        <p>ELENA ROSTOVA</p>
+        <p>{props.by}</p>
       </div>
     </div>
   );

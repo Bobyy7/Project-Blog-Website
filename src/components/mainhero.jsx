@@ -1,6 +1,6 @@
 export const MainHero = () => {
   return (
-    <div className="mt-16 px-12 flex gap-16">
+    <div className="mt-16 px-12 max-w-7xl m-auto flex gap-16">
       <div className="flex-col ">
         <div className="flex items-center gap-2">
           <p className="text-[#a04028] font-semibold text-[11px]">
